@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Conda / venv
+.env/
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Data & checkpoints
+data/
+datasets/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
